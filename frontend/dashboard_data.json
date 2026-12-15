@@ -1,0 +1,86 @@
+﻿[
+    {
+        "value":  [
+                      {
+                          "event_time":  "2026-12-15 09:30:00",
+                          "temperature":  11.1,
+                          "windspeed":  2.58,
+                          "weather_code":  3.0,
+                          "country":  "France",
+                          "city":  "Paris",
+                          "wind_alert_level":  "level_0",
+                          "heat_alert_level":  "level_0"
+                      },
+                      {
+                          "event_time":  "2026-12-15 10:15:00",
+                          "temperature":  11.3,
+                          "windspeed":  2.64,
+                          "weather_code":  61.0,
+                          "country":  "France",
+                          "city":  "Paris",
+                          "wind_alert_level":  "level_0",
+                          "heat_alert_level":  "level_0"
+                      },
+                      {
+                          "event_time":  "2026-12-15 10:30:00",
+                          "temperature":  11.4,
+                          "windspeed":  2.69,
+                          "weather_code":  61.0,
+                          "country":  "France",
+                          "city":  "Paris",
+                          "wind_alert_level":  "level_0",
+                          "heat_alert_level":  "level_0"
+                      },
+                      {
+                          "event_time":  "2026-12-15 10:45:00",
+                          "temperature":  11.6,
+                          "windspeed":  2.72,
+                          "weather_code":  null,
+                          "country":  "France",
+                          "city":  "Paris",
+                          "wind_alert_level":  "level_0",
+                          "heat_alert_level":  "level_0"
+                      },
+                      {
+                          "event_time":  "2026-12-15T11:00:00Z",
+                          "city":  "Paris",
+                          "country":  "France",
+                          "latitude":  48.853382,
+                          "longitude":  2.355208,
+                          "temperature":  11.7,
+                          "windspeed":  2.84,
+                          "weather_code":  3,
+                          "wind_alert_level":  "level_0",
+                          "heat_alert_level":  "level_0",
+                          "source":  "open-meteo-api"
+                      },
+                      {
+                          "event_time":  "2026-12-15T11:15:00Z",
+                          "city":  "Paris",
+                          "country":  "France",
+                          "latitude":  48.853382,
+                          "longitude":  2.355208,
+                          "temperature":  11.8,
+                          "windspeed":  2.92,
+                          "weather_code":  3,
+                          "wind_alert_level":  "level_0",
+                          "heat_alert_level":  "level_0",
+                          "source":  "open-meteo-api"
+                      }
+                  ],
+        "Count":  6
+    },
+    {
+        "event_time":  "2026-12-15T11:30:00Z",
+        "city":  "Paris",
+        "country":  "France",
+        "latitude":  48.853382,
+        "longitude":  2.355208,
+        "temperature":  11.9,
+        "windspeed":  2.94,
+        "weather_code":  3,
+        "wind_alert_level":  "level_0",
+        "heat_alert_level":  "level_0",
+        "source":  "open-meteo-api"
+    }
+]
